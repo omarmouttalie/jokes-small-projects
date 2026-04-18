@@ -1,0 +1,113 @@
+body {
+    background: #2A7B9B;
+background: linear-gradient(90deg, rgba(42, 123, 155, 1) 0%, rgba(87, 199, 133, 1) 50%, rgba(237, 221, 83, 1) 100%);
+}
+
+
+* {
+    font-family: Montserrat;
+}
+
+.main {
+    font-size: 1.4rem;
+}
+
+h1{
+    text-align: center;
+}
+
+#btn{
+    color: #b5f2f4;
+    background-color: #2F2FE4;
+    font-size: 1.3rem;
+    font-weight: bold;
+    border: none;
+    padding: 12px;
+    border-radius: 10px;
+    transition: all ease 0.5s;
+    cursor: pointer;
+}
+
+#btn:hover{
+    color:  #2F2FE4;
+    background-color: #b5f2f4;
+    transform: translateY(-10%);
+    box-shadow: 0 10px 10px rgba(0, 0, 0, 0.201);
+}
+
+#btn:active{
+    opacity: 0.7;
+    transform: none;
+    transition: none;
+}
+
+.jokeContainer{
+    margin-top: 15px;
+    border: 1px black solid;
+    background-color: rgba(255, 228, 196, 0.226);
+    border-radius: 12px;
+}
+
+.container {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    border: 2px black solid;
+    padding: 25px;
+    border-radius: 12px;
+    background-color: rgba(159, 65, 247, 0.254);
+}
+
+
+#reset-btn {
+    color: #cef9ce;
+    background-color: #e80707;
+    font-size: 1.3rem;
+    font-weight: bold;
+    border: none;
+    padding: 12px;
+    border-radius: 10px;
+    transition: all ease 0.5s;
+    cursor: pointer;
+    margin: 15px;
+}
+
+#reset-btn:hover{
+    color:  #e80707;
+    background-color: #cef9ce;
+    transform: translateY(-10%);
+    box-shadow: 0 10px 10px rgba(0, 0, 0, 0.201);
+}
+
+#reset-btn:active{
+    opacity: 0.7;
+    transform: none;
+    transition: none;
+}
+
+.btnContainer {
+    display: flex;
+    justify-self: center;
+    align-items: center;
+}
+
+footer {
+    margin-top: 450px;
+    display: flex;
+    justify-content: space-evenly;
+    align-items: center;
+}
+
+footer p, a {
+    background-color: rgba(252, 14, 208, 0.17);
+    padding: 15px;
+    border-radius: 12px;
+    font-weight: 500;
+    transition: all ease 0.5s;
+}
+
+footer p:hover, a:hover{
+    transform: translateY(-15%);
+    color: #2F2FE4;
+}
